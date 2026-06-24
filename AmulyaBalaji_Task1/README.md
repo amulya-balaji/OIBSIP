@@ -27,31 +27,34 @@ Instead of relying on heavy image assets or third-party graphic dependencies, th
 ---
 
 ## 📂 Project Directory File Map
-
-```text
+```
+text
 landing-page/
 │
 ├── index.html   # Main application markup blueprint and semantic sections
 ├── style.css    # Layout rules, color tokens, and interface animation styles
 └── README.md    # Documentation artifact for submission
-
-🏁 How to Run Locally
+```
+## 🏁 How to Run Locally
+```
 To view and interact with this project live on your local machine:
 
 Clone this repository to your workstation:
 
 Bash
-git clone [https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git)
+
+git clone https://github.com/amulya-balaji/OIBSIP
 Navigate directly into the project directory.
 
 Open the index.html file using any modern web browser (Chrome, Firefox, Safari, Edge).
+```
 
-📝 Internship Details
-Organization: Oasis Infobyte
+## 📝 Internship Details
+**Organization**: Oasis Infobyte
 
-Role: Web Development and Design Intern
+**Role**: Web Development and Design Intern
 
-Task Identifier: Task 1 - Landing Page Design
+**Task Identifier**: Task 1 - Landing Page Design
 
-Author
-Developed with commitment by [Your Name] Connect with me on LinkedIn | GitHub
+### Author
+Developed with commitment by **Amulya Balaji**
